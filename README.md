@@ -1,3 +1,3 @@
 # learning-notes
-it's my first repository
-author-mahantesh 
+it's my first repository.
+author-mahantesh, 
